@@ -11,6 +11,9 @@
 2. 安装过程：  
 源码下载————>运行————>编译执行————>安装  
 其中：一般将源码解压缩到/usr/local/src目录下，运行【./configure —-prefix=PREFIX】(PREFIX为安装位置)，编译执行make，安装make install  
+3.linux中source、sh、bash、./有什么区别  
+参考[Linux中source、sh、bash、./有什么区别](https://www.cnblogs.com/pcat/p/5467188.html)  
+
 
 
 
